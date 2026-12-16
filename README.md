@@ -11,3 +11,8 @@
 | [Dunhuang](https://arxiv.org/pdf/1907.04589) |Google Drive /[Baidu Netdisk]() () |
 | [Shaanxi](https://www.nature.com/articles/s40494-025-01827-3.pdf) |Google Drive /[Baidu Netdisk]() () |
 | MuralBench |Google Drive /[Baidu Netdisk]() () |
+
+## 🧮 Evaluation
+```
+python cal_metrics.py
+```
