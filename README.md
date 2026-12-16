@@ -16,9 +16,9 @@
 ## 📷️ Visual Results
 | Dataset | Download Link |
 |---------|------|
-| [Dunhuang](https://arxiv.org/pdf/1907.04589) |Google Drive /[Baidu Netdisk]() () |
-| [Shaanxi](https://www.nature.com/articles/s40494-025-01827-3.pdf) |Google Drive /[Baidu Netdisk]() () |
-| MuralBench |Google Drive /[Baidu Netdisk]() () |
+| [Dunhuang](https://arxiv.org/pdf/1907.04589) |Google Drive /[Baidu Netdisk](https://pan.baidu.com/s/1-z7IlUNd2EnmDKWcERpdTw?pwd=4645) (4645) |
+| [Shaanxi](https://www.nature.com/articles/s40494-025-01827-3.pdf) |Google Drive /[Baidu Netdisk](https://pan.baidu.com/s/1LrZd29jA9AVw-xvWAVEIYA?pwd=yntr) (yntr) |
+| MuralBench |Google Drive /[Baidu Netdisk](https://pan.baidu.com/s/1wKOAUGcSNQpCDPib-yI1OQ?pwd=sgc5) (sgc5) |
 
 ## 🧮 Evaluation
 ```
