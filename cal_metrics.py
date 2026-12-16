@@ -141,14 +141,14 @@ def main():
     parser.add_argument(
         "--inp_imgs",
         type=str,
-        default=r'F:\ACMMM2026\1-Experiment_results\3-MuralBench',
+        default='',
         help="Path(s) to the input (SR) images directories."
     )
 
     parser.add_argument(
         "--gt_imgs",
         type=str,
-        default=r'F:\ACMMM2026\1-Experiment_results\3-MuralBench\10-GT',
+        default='',
         help="Path(s) to the ground truth (GT) images directories."
     )
 
@@ -200,7 +200,7 @@ def main():
     fid_metric = pyiqa.create_metric('fid', device=device)
     logger.info("IQA metrics initialized.\n")
 
-    categories = ['4-IRSDE']
+    categories = ['']
 
     logger.info("\n===== Starting Evaluation =====\n")
 
