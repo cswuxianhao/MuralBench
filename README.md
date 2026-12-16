@@ -1,5 +1,5 @@
 # MuralBench: A Large-Scale Benchmark Dataset and Diffusion Baseline for Mural Image Restoration
-> [Xianhao Wu]() <sup>1</sup>, [Qiyuan Guan](https://guanqiyuan.github.io/) <sup>1</sup>, [Xiang Chen](https://cschenxiang.github.io/) <sup>1</sup>, 
+> [Xianhao Wu](https://cswuxianhao.github.io/) <sup>1</sup>, [Qiyuan Guan](https://guanqiyuan.github.io/) <sup>1</sup>, [Xiang Chen](https://cschenxiang.github.io/) <sup>1</sup>, 
 >
 >  Nanjing University of Science and Technology<sup>1</sup>
 
